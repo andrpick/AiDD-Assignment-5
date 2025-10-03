@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Andrew Pickering's Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-bar">
+            <div class="brand"><a href="index.html">Andrew <span>Pickering</span></a></div>
+            <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="projects-hero">
+            <h1>My Projects</h1>
+            <p>Here are some of the projects I've worked on that demonstrate my skills in information systems, data analysis, process improvement, and business intelligence.</p>
+        </section>
+
+        <section class="projects-grid">
+            <div class="project-card">
+                <div class="project-image-gallery">
+                    <img src="images/movers.jpg" alt="Customer Leaderboard Dashboard - Movers Analysis" class="project-screenshot" onclick="openModal(this)">
+                    <img src="images/Revenue.jpg" alt="Customer Leaderboard Dashboard - Revenue Metrics" class="project-screenshot" onclick="openModal(this)">
+                    <img src="images/totals.jpg" alt="Customer Leaderboard Dashboard - Total Performance" class="project-screenshot" onclick="openModal(this)">
+                    <img src="images/waste.jpg" alt="Customer Leaderboard Dashboard - Waste Management" class="project-screenshot" onclick="openModal(this)">
+                </div>
+                <div class="project-content">
+                    <h2>Customer Leaderboard Dashboard</h2>
+                    <p class="project-tech">Power BI, Microsoft SQL Server, SQL, ETL</p>
+                    <p class="project-description">
+                        Developed a dynamic Customer Leaderboard dashboard for Arcwood Environmental (formerly Heritage Environmental Solutions) using Power BI and Microsoft SQL Server. The dashboard provides insights into customer engagement and performance metrics, successfully presented to senior leadership and 100+ individuals.
+                    </p>
+                    <div class="project-features">
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li>Dynamic customer performance tracking</li>
+                            <li>Real-time engagement metrics</li>
+                            <li>Interactive data visualization</li>
+                            <li>ETL processes for data preparation</li>
+                            <li>Stakeholder presentation and reporting</li>
+                        </ul>
+                    </div>
+                    <!-- Project links removed -->
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div style="color: white; font-size: 1.2rem;">Process Improvement Analytics</div>
+                </div>
+                <div class="project-content">
+                    <h2>Process Improvement Analytics System</h2>
+                    <p class="project-tech">Jira, Power BI, Snowflake, SQL, KPI Development</p>
+                    <p class="project-description">
+                        Developed a comprehensive process improvement analytics system for Allied Solutions LLC. Analyzed data from Jira, exported to Power BI using Snowflake, and created dashboards to assess performance of process improvement initiatives with scalable KPI methodologies.
+                    </p>
+                    <div class="project-features">
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li>Jira data analysis and visualization</li>
+                            <li>Snowflake integration for data processing</li>
+                            <li>Scalable KPI development methodologies</li>
+                            <li>Process improvement tracking</li>
+                            <li>Leadership reporting and stakeholder communication</li>
+                        </ul>
+                    </div>
+                    <!-- Project links removed -->
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div style="color: white; font-size: 1.2rem;">Little 500 Event Management</div>
+                </div>
+                <div class="project-content">
+                    <h2>Little 500 Event Management System</h2>
+                    <p class="project-tech">Event Planning, Logistics, Project Management, Inventory Management</p>
+                    <p class="project-description">
+                        Coordinated and executed logistics for the Little 500 Bike Race, one of the largest collegiate cycling events in the U.S. Managed comprehensive event planning including participant coordination, safety measures, and inventory management for seamless operations.
+                    </p>
+                    <div class="project-features">
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li>Event logistics coordination and execution</li>
+                            <li>Participant registration and management</li>
+                            <li>Safety protocol implementation</li>
+                            <li>Inventory and supply management</li>
+                            <li>Stakeholder communication and reporting</li>
+                        </ul>
+                    </div>
+                    <!-- Project links removed -->
+                </div>
+            </div>
+        </section>
+
+        <section class="additional-projects">
+            <h2>Additional Work</h2>
+            <div class="mini-projects">
+                <div class="mini-project">
+                    <h3>Personal Website (This Site)</h3>
+                    <p>HTML, CSS, JavaScript</p>
+                    <p>A responsive personal website showcasing my portfolio and skills, built with modern web technologies and AI assistance.</p>
+                </div>
+                <div class="mini-project">
+                    <h3>Bike Rental Program Management</h3>
+                    <p>Program Management, Education, Community Engagement</p>
+                    <p>Oversaw bike rental initiative, educating students on bike handling and maintenance, preparing them for Little 500 participation.</p>
+                </div>
+                <div class="mini-project">
+                    <h3>Commercial Driving Operations</h3>
+                    <p>Logistics, Operations Management, Safety</p>
+                    <p>Managed complex warehouse operations and commercial driving across central Indiana, handling thousands of pounds of ice with exceptional work ethic.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Andrew Pickering's Personal Website. All rights reserved.</p>
+        <p>Built with HTML, CSS, and AI assistance</p>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
